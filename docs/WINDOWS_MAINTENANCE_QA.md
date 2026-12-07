@@ -1,0 +1,7 @@
+# Windows maintenance pilot — QA evidence
+
+The administrator supplied QA_RESULT.json and QA_LOG.txt. Reviewed: 13 main tests PASS, plus the ApplyAndRollback subtest; final PASS. maintenanceQA=true, pilotMarkerPresent=true. The real-app pilot exercised 2.2.0 → 2.2.1 → 2.2.0 using disposable copies, temporary keys and fixture profiles. 123 lessons, 3,341 questions and 247 audio files were preserved; rollback was exact. Full pilot archive: 109,804,188 bytes; delta: 44,376 bytes.
+
+Scope: backend maintenance tests executed on administrator's Windows machine. Not acceptance of live Electron UI, actual Ollama inference, a production signing key, real student profiles, online distribution or scientific accuracy. QA_RESULT.json explicitly reports actualOllama=pending, windowsUI=pending manual acceptance, scientificReview=pending, releasePublished=false. No raw logs, local paths, keys or personal information are committed.
+
+Next: prepare 2.2.2 Student Edition from a clean 2.2.0 baseline and verified eight-file overlay using Developer Studio 1.2; set target version 2.2.2, use the administrator's real signing key on the local machine. Verify, import offline on a test installation, check Electron UI/AI/audio/profile continuity and rollback, record actual acceptance. Do not distribute temporary test keys. Only draft a release after required acceptance and distribution rights are confirmed. The release repository remains private; anonymous student updater access is not configured. The admin source CI is separate from student application source and release signing.
